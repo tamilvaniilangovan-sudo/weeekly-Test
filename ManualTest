@@ -1,0 +1,101 @@
+1.Explain about State Transition Techniques?
+    State Transition Technique is a black-box testing technique used to test systems where the output depends on the current state and previous events. 
+    It verifies how a system moves from one state to another when specific inputs are given.
+Key Points:
+    A state is a condition of the system at a particular time.
+    A transition is the movement from one state to another due to an input or event.
+    Represented using a state transition diagram or state transition table.
+    Used to test both valid and invalid transitions.
+Advantages:
+    Helps test sequential behavior.
+    Ensures all possible states are covered.
+For Example:
+     In a login system, As per requirement, if a user enters the wrong password three times, the account moves from Active state to Locked state.
+
+
+2.Explain in detail about WhiteBoxTesting Techniques
+     White Box Testing is also called Clear Box, Glass Box, or Structural Testing.
+     It is a software testing technique where the tester has full knowledge of the internal code structure, logic, and implementation of the application.
+Techniques:
+     1. Statement Coverage: Ensures each statement in the code is executed at least once.
+     2. Branch Coverage:Ensures each branch (TRUE/FALSE) is executed.
+     3. Condition Coverage:Tests each individual condition in a decision statement.
+     4. Multiple Condition Coverage: It ensures that all possible combinations of conditions in a decision statement are tested.
+     5. Basis Path Testing: Ensures execution of all independent paths in a program at least once.
+     6. Loop Testing: Checks loops for zero, one, multiple, and maximum iterations.
+
+3.Explain the Advantages and Disadvantages of Experience Based Testing Technique?
+Advantages:
+   Adaptable to Sparse Documentation – Works well even when detailed requirements are missing.
+   Efficient under Time Constraints – Provides quick testing in short timelines.
+   Leverages Domain Expertise – Uses the tester’s knowledge to identify high-risk areas.
+   Early Developer Feedback – Helps detect and fix defects early.
+   Covers Real-World Scenarios – Useful for finding operational and usability issues.
+
+Disadvantages:
+  Dependent on Tester Skill – Effectiveness varies with tester experience.
+  Repeatability Issues – Hard to reproduce exact test steps.
+  Limited Coverage Visibility – Difficult to measure which areas were tested.
+  Poor Automation Support – Not easily converted to automated tests.
+  Less Documentation – Traceability of defects to requirements is weak.
+
+
+4.Explain Defect Lifecycle with the Flow Diagram.
+
+                                           New
+                                            |
+                        --------------> Assigned                         ___________
+                        |                   |                            |Duplicate|
+                        |                 Open-------------------------> |Rejected |
+                        |                   |                            |Deferred |
+                        |                 Fixed                          |Not a bug|
+                        |                   |                            -----------
+                        |              Pending Retest
+                        |                   |
+                     Reopened  <----------Retest
+                                            |
+                                        Verified
+                                            |
+                                          Closed
+
+
+5.Brief about Test Metrics , Test Estimation and Test Pyramid?
+Test Metrics:
+Test Metrics are quantitative measures used to assess the quality, progress, and effectiveness of software testing. 
+They help in decision-making and improving product quality.
+
+Common Test Metrics:
+
+             Metric                                         Formula / Description                                          Example       
+
+  Percentage of Test Cases Executed      |  Executed Test Cases / Total Test Cases  × 100   | Total Test Cases = 500, Executed = 425 → 425/500 × 100 = 85% 
+  Test Case Effectiveness                |  Defects Detected / Test Cases Run  × 100        | Test Cases Run = 400, Defects Detected = 60 → 60/400 × 100 = 15% 
+  Passed Test Cases Percentage           |  Passed Test Cases / Executed Test Cases × 100   | Passed = 320, Executed = 400 → 320/400 × 100 =  80%  
+  Failed Test Cases Percentage           |  Failed Test Cases / Executed Test Cases  × 100  | Failed = 60, Executed = 400 → 60/400 × 100 =  15% 
+  Blocked Test Cases Percentage          |  Blocked Test Cases / Executed Test Cases  × 100 | Blocked = 20, Executed = 400 → 20/400 × 100 = 5%  
+  Fixed Defects Percentage               |  Defects Fixed / Defects Reported  × 100         | Defects Reported = 100, Fixed = 85 → 85/100 × 100 =  85%   
+
+Test Estimation
+Test Estimation is the process of predicting the effort, time, and resources required to complete testing activities for a software project.
+
+Common Test Estimation Techniques:
+     Expert Judgment: Based on tester experience.
+     Work Breakdown Structure (WBS): Divide testing tasks and estimate effort for each.
+     Function Point Analysis: Estimate effort based on software functionality.
+     Use Case Point Method: Effort estimation based on use cases.
+
+Test Pyramid:
+Test Pyramid is a conceptual model that shows the ideal distribution of different types of tests in a project.
+The three layers of the test pyramid:
+
+ Unit Tests:
+    Designed to verify individual components or functions in isolation.
+    They are fast to write, execute, and maintain, making them ideal for early bug detection.
+
+ Integration Tests:
+    These tests check how different units or components work together, forming the middle layer of the pyramid.
+    They are more complex and take longer to run than unit tests but are still faster and less brittle than end-to-end tests.
+
+ End-to-End (UI):
+   The fewest tests, which simulate a real user's journey through the application from start to finish.
+   These are the slowest and most expensive to run, so they should be used sparingly to test critical user flows.
